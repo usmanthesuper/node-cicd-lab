@@ -11,3 +11,5 @@ A basic Node.js Student Management application used to learn CI/CD with Git, Git
 | `npm start` | Run the application |
 | `npm test` | Run the automated tests |
 | `npm run build` | Generate the release files in `dist/` |
+
+The pipeline caches npm dependencies to make later runs faster.
