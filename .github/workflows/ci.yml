@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 env:
-  APP_ENV: staging
+  APP_ENV: production
 
 jobs:
   build:
