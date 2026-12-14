@@ -1,0 +1,33 @@
+name: Node.js CI Pipeline
+
+# Events that trigger this workflow
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Jobs to execute
+jobs:
+  test:
+    name: Run Node.js Tests
+    # GitHub-hosted virtual machine
+    runs-on: ubuntu-latest
+    steps:
+      # Step 1: Download repository source code
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # Step 2: Install Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Step 3: Install project dependencies
+      - name: Install Dependencies
+        run: npm install
+
+      # Step 4: Execute automated tests
+      - name: Run Automated Tests
+        run: npm test
