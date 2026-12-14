@@ -51,7 +51,7 @@ jobs:
 
       - name: Verify Deployment Files
         run: |
-          test -f deployment/app.js
+          test -f deployment/wrong-file.js
           test -f deployment/package.json
           echo "Deployment files verified successfully."
 
